@@ -2,10 +2,10 @@
     "outbounds": [
         {
             "type": "vless",
-            "tag": "1 🇮🇩 Alibaba (US) Technology Co.. Ltd. WS TLS",
+            "tag": "6 🇮🇩 Akamai Connected Cloud WS TLS",
             "server": "104.18.1.196",
             "server_port": 443,
-            "uuid": "2df8c68e-bcb9-42ab-ae79-1abbf266389f",
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
             "network": "tcp",
             "packet_encoding": "xudp",
             "tls": {
@@ -17,7 +17,7 @@
                 "headers": {
                     "Host": "vpn.ex-vpn.my.id"
                 },
-                "path": "/149.129.218.213-443",
+                "path": "/172.232.234.62-443",
                 "type": "ws"
             },
             "multiplex": {
@@ -26,10 +26,34 @@
         },
         {
             "type": "vless",
-            "tag": "3 🇮🇩 PT. Eka Mas Republik WS TLS",
+            "tag": "9 🇮🇩 Alibaba (US) Technology Co.. Ltd. WS TLS",
             "server": "104.18.1.196",
             "server_port": 443,
-            "uuid": "2df8c68e-bcb9-42ab-ae79-1abbf266389f",
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
+            "network": "tcp",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "insecure": true,
+                "server_name": "vpn.ex-vpn.my.id"
+            },
+            "transport": {
+                "headers": {
+                    "Host": "vpn.ex-vpn.my.id"
+                },
+                "path": "/147.139.189.225-443",
+                "type": "ws"
+            },
+            "multiplex": {
+                "enabled": false
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "2 🇮🇩 PT. Eka Mas Republik WS TLS",
+            "server": "104.18.1.196",
+            "server_port": 443,
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
             "network": "tcp",
             "packet_encoding": "xudp",
             "tls": {
@@ -50,34 +74,10 @@
         },
         {
             "type": "vless",
-            "tag": "4 🇮🇩 PT Telekomunikasi Indonesia WS TLS",
-            "server": "104.18.1.196",
-            "server_port": 443,
-            "uuid": "2df8c68e-bcb9-42ab-ae79-1abbf266389f",
-            "network": "tcp",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "insecure": true,
-                "server_name": "vpn.ex-vpn.my.id"
-            },
-            "transport": {
-                "headers": {
-                    "Host": "vpn.ex-vpn.my.id"
-                },
-                "path": "/36.95.152.58-12137",
-                "type": "ws"
-            },
-            "multiplex": {
-                "enabled": false
-            }
-        },
-        {
-            "type": "vless",
             "tag": "5 🇮🇩 Sekolah Tinggi Teknologi Kedirgantaraan Yogyakarta WS TLS",
             "server": "104.18.1.196",
             "server_port": 443,
-            "uuid": "2df8c68e-bcb9-42ab-ae79-1abbf266389f",
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
             "network": "tcp",
             "packet_encoding": "xudp",
             "tls": {
@@ -98,10 +98,10 @@
         },
         {
             "type": "vless",
-            "tag": "6 🇮🇩 Akamai Connected Cloud WS TLS",
+            "tag": "13 🇮🇩 PT Telekomunikasi Indonesia WS TLS",
             "server": "104.18.1.196",
             "server_port": 443,
-            "uuid": "2df8c68e-bcb9-42ab-ae79-1abbf266389f",
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
             "network": "tcp",
             "packet_encoding": "xudp",
             "tls": {
@@ -113,7 +113,7 @@
                 "headers": {
                     "Host": "vpn.ex-vpn.my.id"
                 },
-                "path": "/172.232.249.224-2053",
+                "path": "/36.95.152.58-12137",
                 "type": "ws"
             },
             "multiplex": {
@@ -122,10 +122,10 @@
         },
         {
             "type": "vless",
-            "tag": "2 🇮🇩 Alibaba (US) Technology Co.. Ltd. WS TLS",
+            "tag": "7 🇮🇩 Akamai Connected Cloud WS TLS",
             "server": "104.18.1.196",
             "server_port": 443,
-            "uuid": "2df8c68e-bcb9-42ab-ae79-1abbf266389f",
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
             "network": "tcp",
             "packet_encoding": "xudp",
             "tls": {
@@ -137,7 +137,151 @@
                 "headers": {
                     "Host": "vpn.ex-vpn.my.id"
                 },
-                "path": "/147.139.189.225-443",
+                "path": "/172.232.234.62-74",
+                "type": "ws"
+            },
+            "multiplex": {
+                "enabled": false
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "11 🇮🇩 Alibaba (US) Technology Co.. Ltd. WS TLS",
+            "server": "104.18.1.196",
+            "server_port": 443,
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
+            "network": "tcp",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "insecure": true,
+                "server_name": "vpn.ex-vpn.my.id"
+            },
+            "transport": {
+                "headers": {
+                    "Host": "vpn.ex-vpn.my.id"
+                },
+                "path": "/149.129.218.213-443",
+                "type": "ws"
+            },
+            "multiplex": {
+                "enabled": false
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "8 🇮🇩 Akamai Connected Cloud WS TLS",
+            "server": "104.18.1.196",
+            "server_port": 443,
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
+            "network": "tcp",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "insecure": true,
+                "server_name": "vpn.ex-vpn.my.id"
+            },
+            "transport": {
+                "headers": {
+                    "Host": "vpn.ex-vpn.my.id"
+                },
+                "path": "/172.232.234.62-4399",
+                "type": "ws"
+            },
+            "multiplex": {
+                "enabled": false
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "4 🇮🇩 Akamai Connected Cloud WS TLS",
+            "server": "104.18.1.196",
+            "server_port": 443,
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
+            "network": "tcp",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "insecure": true,
+                "server_name": "vpn.ex-vpn.my.id"
+            },
+            "transport": {
+                "headers": {
+                    "Host": "vpn.ex-vpn.my.id"
+                },
+                "path": "/172.232.234.62-32225",
+                "type": "ws"
+            },
+            "multiplex": {
+                "enabled": false
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "10 🇮🇩 Akamai Connected Cloud WS TLS",
+            "server": "104.18.1.196",
+            "server_port": 443,
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
+            "network": "tcp",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "insecure": true,
+                "server_name": "vpn.ex-vpn.my.id"
+            },
+            "transport": {
+                "headers": {
+                    "Host": "vpn.ex-vpn.my.id"
+                },
+                "path": "/172.232.234.62-9377",
+                "type": "ws"
+            },
+            "multiplex": {
+                "enabled": false
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "1 🇮🇩 Akamai Connected Cloud WS TLS",
+            "server": "104.18.1.196",
+            "server_port": 443,
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
+            "network": "tcp",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "insecure": true,
+                "server_name": "vpn.ex-vpn.my.id"
+            },
+            "transport": {
+                "headers": {
+                    "Host": "vpn.ex-vpn.my.id"
+                },
+                "path": "/172.232.234.62-20205",
+                "type": "ws"
+            },
+            "multiplex": {
+                "enabled": false
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "14 🇮🇩 Akamai Connected Cloud WS TLS",
+            "server": "104.18.1.196",
+            "server_port": 443,
+            "uuid": "6bda2168-f37f-40b1-83da-52668397f9a3",
+            "network": "tcp",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "insecure": true,
+                "server_name": "vpn.ex-vpn.my.id"
+            },
+            "transport": {
+                "headers": {
+                    "Host": "vpn.ex-vpn.my.id"
+                },
+                "path": "/172.232.234.62-12306",
                 "type": "ws"
             },
             "multiplex": {
